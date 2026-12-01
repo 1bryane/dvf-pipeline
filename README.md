@@ -11,4 +11,4 @@ Ensuite:
 
 Status: En construction
 
-La version Complète(schéma, commands résultats SQL, capture du lignage) vient dimanche conflict
+La version Complète(schéma, commands résultats SQL, capture du lignage) vient dimanche conflitenun
