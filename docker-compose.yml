@@ -11,5 +11,16 @@ services:
       interval: 5s
       retries: 5
 
+  ingest:
+    build: .
+    env_file: .env
+    environment:
+      POSTGRES_HOST: db
+    volumes:
+      - ./data:/app/data
+    depends_on:
+      db:
+        condition: service_healthy
+
 volumes:
   pgdata:

@@ -1,0 +1,1 @@
+print("Conteneur ingest opérationnel !")
